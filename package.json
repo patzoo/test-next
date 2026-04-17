@@ -8,7 +8,13 @@
     "start": "next start",
     "lint": "eslint"
   },
+  "prisma": {
+    "schema": "prisma/schema.prisma"
+  },
   "dependencies": {
+    "@headlessui/react": "^2.2.9",
+    "@prisma/client": "^6.0.0",
+    "bootstrap": "^5.3.8",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
@@ -17,6 +23,7 @@
     "@tailwindcss/postcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "16.1.1",
+    "prisma": "^6.0.0",
     "tailwindcss": "^4"
   }
 }
